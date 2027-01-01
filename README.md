@@ -2,7 +2,7 @@
 
 ## What it is
 
-This repository introduces a DecisionTreeClassifier model from the scikit-learn library. In this context, it classifies beans into seven categories based on their properties with 92% accuracy.
+This repository introduces a RandomForestClassifier model from the scikit-learn library. In this context, it classifies beans into seven categories based on their properties with 92% accuracy.
 
 ## How to test
 

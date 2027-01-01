@@ -1,4 +1,5 @@
 from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier
 import pandas as pd
 
 train_data_path = "train_data.csv"
@@ -17,7 +18,7 @@ features = [
 X = train_data[features]
 y = train_data.Class
 
-tree_model = DecisionTreeClassifier(random_state=1)
+tree_model = RandomForestClassifier(n_estimators=100, random_state=1)
 tree_model.fit(X, y)
 
 test_X = test_data[features]
